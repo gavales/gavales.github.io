@@ -34,8 +34,6 @@ nav ol li {
   margin-left: -1.3em;
   text-align: center;
   padding: 7px 15px;
-  // background: var(--body-bg-color);
-  // border: 1px solid var(--accent);
 }
 nav ol > li::before {
   content: none;
@@ -56,7 +54,7 @@ h2 {
   // text-align: center;
   font-style: italic;
   top: 0;
-  background-color: #ffffff;
+  background-color: var(--body-bg-color);
   padding-top: 0.75em;
   padding-bottom: 0.5em;
   border-bottom: 1px solid var(--accent);
@@ -223,7 +221,7 @@ body:has(.home) {
   [role='doc-endnotes'] a, [role='doc-endnotes'] a:visited {
     color: #ffffff;
   }
-  body {
+  body, h1, h2 {
     background: #0d0d0d;
   }
   #actionoutline:hover {
