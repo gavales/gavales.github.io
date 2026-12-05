@@ -196,7 +196,7 @@ article header {
   border-radius: 10px;
 }
 .pill {
-  background-color: ;
+  background-color: #c8102e;
 }
 .card header {
   font-weight: bold;
@@ -267,6 +267,12 @@ button[class='outline contrast']:hover {
   .scroller .card {
     width: 90vw;
   }
+
+  nav ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+  }
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -295,7 +301,7 @@ button[class='outline contrast']:hover {
   .banner p, h1, h2, h3 {
     color: #ffffff;
   }
-  h1 {
+  h1, h2 {
     border-bottom: 1px solid #ffffff;
   }
 }
