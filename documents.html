@@ -70,12 +70,16 @@
 
 footer {
   border-top: 1px solid var(--accent);
-  margin-left: -2.5em;
-  margin-right: -2.5em;
+  margin-left: -2.2em;
+  margin-right: -2.2em;
   padding-left: 2em;
   padding-right: 2em;
   background-color: #01216933;
-  font-size: 0.7em;
+  font-size: 0.9em;
+}
+.fill img {
+  height: 50vh;
+  object-fit: cover;
 }
 table {
   border-left: 1px solid var(--pico-table-border-color);
@@ -101,15 +105,40 @@ nav[role='doc-toc'] ol li {
 article {
   box-shadow: 0px 5px 15px 15px rgba(100, 100, 100, 0.1);
 }
+blockquote {
+  border-radius: 10px;
+  border-left: 5px solid;
+  border-bottom: 5px solid;
+  border-right: 1px solid;
+  border-top: 1px solid;
+  margin-left: -1em;
+  margin-right: -1em;
+}
+.important {
+  border-color: #c8102e80;
+}
+.note {
+  border-color: #01216980;
+}
+.highlight {
+  padding-top: 1em;
+  padding-bottom: 1em;
+  border: 0px;
+  background: linear-gradient(90deg, #01216940, #c8102e40);
+  font-weight: bold;
+  font-style: italic;
+}
 hr {
   border: none;
   border-top: 1px dashed var(--accent);
 }
 a, a:visited {
   color: var(--accred);
+  text-decoration-color: var(--accred);
 }
 a:hover{
   color: var(--accredhover);
+  text-decoration-color: var(--accredhover);
 }
 [role='doc-endnotes'] a, [role='doc-endnotes'] a:visited {
   color: #000000;
@@ -166,7 +195,7 @@ body {
   padding-top: 3em;
   padding-bottom: 3em;
 }
-.banner p {
+.banner p, .banner ul {
   color: var(--body-bg-color);
   font-size: 1.2em;
 }
@@ -181,6 +210,7 @@ body {
   grid-auto-rows: 1fr;
   overflow-x: auto;
   scroll-behavior: smooth;  
+  scroll-snap-type: x mandatory;
 }
 .scroller .card {
   border-radius: 10px;
@@ -190,13 +220,17 @@ body {
   margin-left: 1em;
   display: inline-block;
   border: 2px solid var(--accent);
+  scroll-snap-align: center;
 }
 
 article header {
   border-radius: 10px;
 }
 .pill {
-  background-color: #c8102e;
+  background-color: #ffdabb;
+  border-radius: 30px;
+  padding: 20px;
+  margin-bottom: 1em;
 }
 .card header {
   font-weight: bold;
@@ -248,6 +282,10 @@ button[class='outline contrast']:hover {
   .scroller .card {
     width: 90vw;
   }
+  footer {
+    margin-left: -2em;
+    margin-right: -2em;
+  }
 }
 @media (max-width: 50rem) {
   .home-child {
@@ -298,11 +336,20 @@ button[class='outline contrast']:hover {
   .banner {
     background-color: #012169b2;
   }
-  .banner p, h1, h2, h3 {
+  .banner p, h1, h2, h3, .banner ul  {
     color: #ffffff;
   }
   h1, h2 {
-    border-bottom: 1px solid #ffffff;
+    color: #fbbf24;
+    border-bottom: 1px solid #fbbf24;
+  }
+  a, a:visited {
+    color: #fbbf24;
+    text-decoration-color: #fbbf24;
+  }
+  a:hover{
+    color: #f5b041;
+    text-decoration-color: #f5b041;
   }
 }
-</style></head><article class="grid banner "><div><h1>Documents &amp; Handouts</h1><p>A list of Club documents, including policies, regulations, and study materials &amp; aids.</p></div></article><div class="overflow-auto scroller"></div><main class="container"><h3>On this page</h3><nav role="doc-toc"><ol style="list-style-type: none"></ol></nav><div style="text-align: center;"><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/PTIRU Designation Certificate.pdf'">PTIRU Designation Certificate.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-00 Policies &amp; Procedures.pdf'">VFC-00 Policies &amp; Procedures.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-012 Flying Member Rules &amp; Regulations.pdf'">VFC-012 Flying Member Rules &amp; Regulations.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-013 Aircraft Booking Policy.pdf'">VFC-013 Aircraft Booking Policy.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-03 Rates &amp; Fees.pdf'">VFC-03 Rates &amp; Fees.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - CPL.pdf'">VFC-30 Student Enrolment Contract - CPL.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - FIR.pdf'">VFC-30 Student Enrolment Contract - FIR.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - IR1.pdf'">VFC-30 Student Enrolment Contract - IR1.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - IR3.pdf'">VFC-30 Student Enrolment Contract - IR3.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - MER.pdf'">VFC-30 Student Enrolment Contract - MER.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - PPL.pdf'">VFC-30 Student Enrolment Contract - PPL.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - RPP.pdf'">VFC-30 Student Enrolment Contract - RPP.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-32 Learn to Fly.pdf'">VFC-32 Learn to Fly.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-33 Getting Started.pdf'">VFC-33 Getting Started.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-34 Licensing Requirements.pdf'">VFC-34 Licensing Requirements.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-35 Guide for International Students.pdf'">VFC-35 Guide for International Students.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-59 Medical Examiners.pdf'">VFC-59 Medical Examiners.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-70 Flight Training Safety Precautions.pdf'">VFC-70 Flight Training Safety Precautions.pdf</button></p></div></main><p><br><br></p><footer class="grid"><div><h4>Regulatory Information</h4><p>The Victoria Flying Club operates under a Transport Canada issued Flight Training Unit Operator Certificate. We are designated by BC Education Quality Assurance (EQA) and the Private Training Institutions Regulatory Unit (PTIRU) within the System Integrity Branch (SIB) of the Ministry of Post-Secondary Education and Future Skills, who regulate our flight training programs.</p><p><a href="https://www.privatetraininginstitutions.gov.bc.ca/"><img src="https://gavales.github.io/assets/ptiru.png" alt="PTIRU Logo" width="100" height="100" style="display: inline;"></a> <a href="https://www2.gov.bc.ca/gov/content/education-training/post-secondary-education/institution-resources-administration/education-quality-assurance"><img src="https://gavales.github.io/assets/eqa.png" alt="BC EQA Logo" width="100" height="100" style="display: inline;"></a></p></div><div><h4>Office Hours</h4><p>Summer: 08:00-20:00 PDT<br>Winter: 08:00-17:00 PDT<br>7 days a week<br><br>© Victoria Flying Club, 2026</p></div><div><h4>Contact Information</h4><p><a href="mailto:info@flyvfc.com">info@flyvfc.com</a><br><a href="tel:+12506562833">(250) 656 - 2833</a><br><a href="https://www.google.com/maps/place/1852+Canso+Rd+%23101,+North+Saanich,+BC+V8L+5V5/@48.645088,-123.4226627,781m/data=!3m1!1e3!4m5!3m4!1s0x548f6862d4675999:0x1a95b70ceba8eea7!8m2!3d48.645088!4d-123.4200931?entry=ttu&amp;g_ep=EgoyMDI1MDIwMi4wIKXMDSoASAFQAw%3D%3D">101 - 1852 Canso Road, North Saanich, BC, V8L 5V5</a><br><br>Built with <a href="https://typst.app/">Typst</a></p></div></footer></body></html>
+</style><script></script></head><article class="grid banner "><div><h1>Documents &amp; Handouts</h1><p>A list of Club documents, including policies, regulations, and study materials &amp; aids.</p></div></article><div class="overflow-auto scroller"></div><main class="container"><h3>On this page</h3><nav role="doc-toc"><ol style="list-style-type: none"></ol></nav><div style="text-align: center;"><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/PTIRU Designation Certificate.pdf'">PTIRU Designation Certificate.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-00 Policies &amp; Procedures.pdf'">VFC-00 Policies &amp; Procedures.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-012 Flying Member Rules &amp; Regulations.pdf'">VFC-012 Flying Member Rules &amp; Regulations.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-013 Aircraft Booking Policy.pdf'">VFC-013 Aircraft Booking Policy.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-03 Rates &amp; Fees.pdf'">VFC-03 Rates &amp; Fees.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - CPL.pdf'">VFC-30 Student Enrolment Contract - CPL.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - FIR.pdf'">VFC-30 Student Enrolment Contract - FIR.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - IR1.pdf'">VFC-30 Student Enrolment Contract - IR1.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - IR3.pdf'">VFC-30 Student Enrolment Contract - IR3.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - MER.pdf'">VFC-30 Student Enrolment Contract - MER.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - PPL.pdf'">VFC-30 Student Enrolment Contract - PPL.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-30 Student Enrolment Contract - RPP.pdf'">VFC-30 Student Enrolment Contract - RPP.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-32 Learn to Fly.pdf'">VFC-32 Learn to Fly.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-33 Getting Started.pdf'">VFC-33 Getting Started.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-34 Licensing Requirements.pdf'">VFC-34 Licensing Requirements.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-35 Guide for International Students.pdf'">VFC-35 Guide for International Students.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-59 Medical Examiners.pdf'">VFC-59 Medical Examiners.pdf</button></p><p><button class="outline contrast" onclick="window.location.href='https://gavales.github.io/documents/VFC-70 Flight Training Safety Precautions.pdf'">VFC-70 Flight Training Safety Precautions.pdf</button></p></div></main><p><br><br></p><footer class="grid"><div><h3>Regulatory Information</h3><p>The Victoria Flying Club operates under a Transport Canada issued Flight Training Unit Operator Certificate. We are designated by BC Education Quality Assurance (EQA) and the Private Training Institutions Regulatory Unit (PTIRU) within the System Integrity Branch (SIB) of the Ministry of Post-Secondary Education and Future Skills, who regulate our flight training programs.</p><p><a href="https://www.privatetraininginstitutions.gov.bc.ca/"><img src="https://gavales.github.io/assets/ptiru.png" alt="PTIRU Logo" width="100" height="100" style="display: inline;"></a> <a href="https://www2.gov.bc.ca/gov/content/education-training/post-secondary-education/institution-resources-administration/education-quality-assurance"><img src="https://gavales.github.io/assets/eqa.png" alt="BC EQA Logo" width="100" height="100" style="display: inline;"></a></p></div><div><h3>Office Hours</h3><p>Summer: 08:00-20:00 PDT<br>Winter: 08:00-17:00 PDT<br>7 days a week<br><br>© Victoria Flying Club, 2026</p></div><div><h3>Contact Information</h3><p><a href="mailto:info@flyvfc.com">info@flyvfc.com</a><br><a href="tel:+12506562833">(250) 656 - 2833</a><br><a href="https://www.google.com/maps/place/1852+Canso+Rd+%23101,+North+Saanich,+BC+V8L+5V5/@48.645088,-123.4226627,781m/data=!3m1!1e3!4m5!3m4!1s0x548f6862d4675999:0x1a95b70ceba8eea7!8m2!3d48.645088!4d-123.4200931?entry=ttu&amp;g_ep=EgoyMDI1MDIwMi4wIKXMDSoASAFQAw%3D%3D">101 - 1852 Canso Road, North Saanich, BC, V8L 5V5</a><br><br>Built with <a href="https://typst.app/">Typst</a></p></div></footer></body></html>

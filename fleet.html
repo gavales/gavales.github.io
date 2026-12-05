@@ -70,12 +70,16 @@
 
 footer {
   border-top: 1px solid var(--accent);
-  margin-left: -2.5em;
-  margin-right: -2.5em;
+  margin-left: -2.2em;
+  margin-right: -2.2em;
   padding-left: 2em;
   padding-right: 2em;
   background-color: #01216933;
-  font-size: 0.7em;
+  font-size: 0.9em;
+}
+.fill img {
+  height: 50vh;
+  object-fit: cover;
 }
 table {
   border-left: 1px solid var(--pico-table-border-color);
@@ -101,15 +105,40 @@ nav[role='doc-toc'] ol li {
 article {
   box-shadow: 0px 5px 15px 15px rgba(100, 100, 100, 0.1);
 }
+blockquote {
+  border-radius: 10px;
+  border-left: 5px solid;
+  border-bottom: 5px solid;
+  border-right: 1px solid;
+  border-top: 1px solid;
+  margin-left: -1em;
+  margin-right: -1em;
+}
+.important {
+  border-color: #c8102e80;
+}
+.note {
+  border-color: #01216980;
+}
+.highlight {
+  padding-top: 1em;
+  padding-bottom: 1em;
+  border: 0px;
+  background: linear-gradient(90deg, #01216940, #c8102e40);
+  font-weight: bold;
+  font-style: italic;
+}
 hr {
   border: none;
   border-top: 1px dashed var(--accent);
 }
 a, a:visited {
   color: var(--accred);
+  text-decoration-color: var(--accred);
 }
 a:hover{
   color: var(--accredhover);
+  text-decoration-color: var(--accredhover);
 }
 [role='doc-endnotes'] a, [role='doc-endnotes'] a:visited {
   color: #000000;
@@ -166,7 +195,7 @@ body {
   padding-top: 3em;
   padding-bottom: 3em;
 }
-.banner p {
+.banner p, .banner ul {
   color: var(--body-bg-color);
   font-size: 1.2em;
 }
@@ -181,6 +210,7 @@ body {
   grid-auto-rows: 1fr;
   overflow-x: auto;
   scroll-behavior: smooth;  
+  scroll-snap-type: x mandatory;
 }
 .scroller .card {
   border-radius: 10px;
@@ -190,13 +220,17 @@ body {
   margin-left: 1em;
   display: inline-block;
   border: 2px solid var(--accent);
+  scroll-snap-align: center;
 }
 
 article header {
   border-radius: 10px;
 }
 .pill {
-  background-color: #c8102e;
+  background-color: #ffdabb;
+  border-radius: 30px;
+  padding: 20px;
+  margin-bottom: 1em;
 }
 .card header {
   font-weight: bold;
@@ -248,6 +282,10 @@ button[class='outline contrast']:hover {
   .scroller .card {
     width: 90vw;
   }
+  footer {
+    margin-left: -2em;
+    margin-right: -2em;
+  }
 }
 @media (max-width: 50rem) {
   .home-child {
@@ -298,11 +336,20 @@ button[class='outline contrast']:hover {
   .banner {
     background-color: #012169b2;
   }
-  .banner p, h1, h2, h3 {
+  .banner p, h1, h2, h3, .banner ul  {
     color: #ffffff;
   }
   h1, h2 {
-    border-bottom: 1px solid #ffffff;
+    color: #fbbf24;
+    border-bottom: 1px solid #fbbf24;
+  }
+  a, a:visited {
+    color: #fbbf24;
+    text-decoration-color: #fbbf24;
+  }
+  a:hover{
+    color: #f5b041;
+    text-decoration-color: #f5b041;
   }
 }
-</style></head><article class="grid banner "><div><h1>Fleet</h1></div><article class="home-child" style="background-image: url('https://gavales.github.io/images/xtztlf.jpg');"></article></article><div class="overflow-auto scroller"></div><main class="container"></main><p><br><br></p><footer class="grid"><div><h4>Regulatory Information</h4><p>The Victoria Flying Club operates under a Transport Canada issued Flight Training Unit Operator Certificate. We are designated by BC Education Quality Assurance (EQA) and the Private Training Institutions Regulatory Unit (PTIRU) within the System Integrity Branch (SIB) of the Ministry of Post-Secondary Education and Future Skills, who regulate our flight training programs.</p><p><a href="https://www.privatetraininginstitutions.gov.bc.ca/"><img src="https://gavales.github.io/assets/ptiru.png" alt="PTIRU Logo" width="100" height="100" style="display: inline;"></a> <a href="https://www2.gov.bc.ca/gov/content/education-training/post-secondary-education/institution-resources-administration/education-quality-assurance"><img src="https://gavales.github.io/assets/eqa.png" alt="BC EQA Logo" width="100" height="100" style="display: inline;"></a></p></div><div><h4>Office Hours</h4><p>Summer: 08:00-20:00 PDT<br>Winter: 08:00-17:00 PDT<br>7 days a week<br><br>© Victoria Flying Club, 2026</p></div><div><h4>Contact Information</h4><p><a href="mailto:info@flyvfc.com">info@flyvfc.com</a><br><a href="tel:+12506562833">(250) 656 - 2833</a><br><a href="https://www.google.com/maps/place/1852+Canso+Rd+%23101,+North+Saanich,+BC+V8L+5V5/@48.645088,-123.4226627,781m/data=!3m1!1e3!4m5!3m4!1s0x548f6862d4675999:0x1a95b70ceba8eea7!8m2!3d48.645088!4d-123.4200931?entry=ttu&amp;g_ep=EgoyMDI1MDIwMi4wIKXMDSoASAFQAw%3D%3D">101 - 1852 Canso Road, North Saanich, BC, V8L 5V5</a><br><br>Built with <a href="https://typst.app/">Typst</a></p></div></footer></body></html>
+</style><script></script></head><article class="grid banner "><div><h1>Fleet</h1><p>We operate two fleets of aircraft:</p><ul><li>A standardized fleet of <strong>12 Commercially Registered aircraft</strong>, used mostly for flight training, but are also available for recreational flights.</li><li><strong>3 Privately Registered aircraft</strong> for cost effective, recreational or time-building (towards the <abbr title="Commercial Pilot Licence" data-title="Commercial Pilot Licence">CPL</abbr>), cross-country missions</li></ul><p>Go to our rates page for a full breakdown of aircraft costs.</p></div><article class="home-child" style="background-image: url('https://gavales.github.io/images/xtztlf.jpg');"></article></article><div class="overflow-auto scroller"><article class="overflow-auto card" id="Commercially Registered Fleet"><p><a href="#Commercially Registered Fleet"><header>Commercially Registered Fleet</header></a></p><div class="pill">For Flight Training &amp; Recreational Flights</div><table><thead><tr><th>Registration</th><th>Model</th><th>Rate (Per hour of flight time)</th></tr></thead><tbody><tr><td><a href="#C-FHDP">C-FHDP</a></td><td>Piper Seminole PA-44-180</td><td>$ 430</td></tr><tr><td><a href="#C-FGIM">C-FGIM</a></td><td>Cessna C172S</td><td>$ 219</td></tr><tr><td><a href="#C-GBMO">C-GBMO</a></td><td>Cessna C172S</td><td>$ 219</td></tr><tr><td><a href="#C-GJZB">C-GJZB</a></td><td>Cessna C172S</td><td>$ 219</td></tr><tr><td><a href="#C-GKMY">C-GKMY</a></td><td>Cessna C172R</td><td>$ 219</td></tr><tr><td><a href="#C-GSDZ">C-GSDZ</a></td><td>Cessna C172S</td><td>$ 219</td></tr><tr><td><a href="#C-GTDK">C-GTDK</a></td><td>Cessna C172S</td><td>$ 219</td></tr><tr><td><a href="#C-GTEX">C-GTEX</a></td><td>Cessna C172S</td><td>$ 219</td></tr><tr><td><a href="#C-GTLF">C-GTLF</a></td><td>Cessna C172S</td><td>$ 219</td></tr><tr><td><a href="#C-GWLY">C-GWLY</a></td><td>Cessna C172S</td><td>$ 219</td></tr><tr><td><a href="#C-GXTZ">C-GXTZ</a></td><td>Cessna C172S</td><td>$ 219</td></tr><tr><td><a href="#C-GYGR">C-GYGR</a></td><td>Cessna R172K</td><td>$ 219</td></tr></tbody></table></article><article class="overflow-auto card" id="Privately Registered Fleet"><p><a href="#Privately Registered Fleet"><header>Privately Registered Fleet</header></a></p><div class="pill">For Non-Training Recreational Flights</div><table><thead><tr><th>Registration</th><th>Model</th><th>Rate (Per hour of flight time)</th></tr></thead><tbody><tr><td><a href="#C-GUPA">C-GUPA</a></td><td>Cessna C172N</td><td>$ 175</td></tr><tr><td><a href="#C-FUHA">C-FUHA</a></td><td>Piper Arrow II PA-28R-20</td><td>$ 200</td></tr><tr><td><a href="#C-GTRQ">C-GTRQ</a></td><td>Piper Tomahawk PA-38-112</td><td>$ 149</td></tr></tbody></table></article><article class="overflow-auto card" id="Alsim AL250 +FTD (Simulator)"><p><a href="#Alsim AL250 +FTD (Simulator)"><header>Alsim AL250 <abbr title="Flight Training Device" data-title="Flight Training Device">FTD</abbr> (Simulator)</header></a></p><div class="pill">For building simulated instrument time towards a licence or rating.</div><table><thead><tr><th>Registration</th><th>Simulated Aircraft</th><th>Rate (Per hour of flight time)</th></tr></thead><tbody><tr><td>TC1243</td><td>Generic Single-engine Piston Aeroplane</td><td>$ 100</td></tr><tr><td>TC1244</td><td>Generic Multi-engine Piston Aeroplane</td><td>$ 100</td></tr></tbody></table><p><strong>Only available for rental with one of our instructors.</strong></p></article></div><main class="container"><h2><span id="C-GUPA">C-GUPA</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GUPA"></div></div><h2><span id="C-FUHA">C-FUHA</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-FUHA"></div></div><h2><span id="C-GTRQ">C-GTRQ</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GTRQ"></div></div><h2><span id="C-FHDP">C-FHDP</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/hdp.jpg" alt="Aircraft C-FHDP"></div></div><h2><span id="C-FGIM">C-FGIM</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/gim.jpg" alt="Aircraft C-FGIM"></div></div><h2><span id="C-GBMO">C-GBMO</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GBMO"></div></div><h2><span id="C-GJZB">C-GJZB</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GJZB"></div></div><h2><span id="C-GKMY">C-GKMY</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GKMY"></div></div><h2><span id="C-GSDZ">C-GSDZ</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GSDZ"></div></div><h2><span id="C-GTDK">C-GTDK</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GTDK"></div></div><h2><span id="C-GTEX">C-GTEX</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GTEX"></div></div><h2><span id="C-GTLF">C-GTLF</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GTLF"></div></div><h2><span id="C-GWLY">C-GWLY</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/wly.jpg" alt="Aircraft C-GWLY"></div></div><h2><span id="C-GXTZ">C-GXTZ</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GXTZ"></div></div><h2><span id="C-GYGR">C-GYGR</span></h2><div class="grid"><code data-lang="typc">()</code><div class="fill"><img src="https://gavales.github.io/images/xtztlf.jpg" alt="Aircraft C-GYGR"></div></div></main><p><br><br></p><footer class="grid"><div><h3>Regulatory Information</h3><p>The Victoria Flying Club operates under a Transport Canada issued Flight Training Unit Operator Certificate. We are designated by BC Education Quality Assurance (EQA) and the Private Training Institutions Regulatory Unit (PTIRU) within the System Integrity Branch (SIB) of the Ministry of Post-Secondary Education and Future Skills, who regulate our flight training programs.</p><p><a href="https://www.privatetraininginstitutions.gov.bc.ca/"><img src="https://gavales.github.io/assets/ptiru.png" alt="PTIRU Logo" width="100" height="100" style="display: inline;"></a> <a href="https://www2.gov.bc.ca/gov/content/education-training/post-secondary-education/institution-resources-administration/education-quality-assurance"><img src="https://gavales.github.io/assets/eqa.png" alt="BC EQA Logo" width="100" height="100" style="display: inline;"></a></p></div><div><h3>Office Hours</h3><p>Summer: 08:00-20:00 PDT<br>Winter: 08:00-17:00 PDT<br>7 days a week<br><br>© Victoria Flying Club, 2026</p></div><div><h3>Contact Information</h3><p><a href="mailto:info@flyvfc.com">info@flyvfc.com</a><br><a href="tel:+12506562833">(250) 656 - 2833</a><br><a href="https://www.google.com/maps/place/1852+Canso+Rd+%23101,+North+Saanich,+BC+V8L+5V5/@48.645088,-123.4226627,781m/data=!3m1!1e3!4m5!3m4!1s0x548f6862d4675999:0x1a95b70ceba8eea7!8m2!3d48.645088!4d-123.4200931?entry=ttu&amp;g_ep=EgoyMDI1MDIwMi4wIKXMDSoASAFQAw%3D%3D">101 - 1852 Canso Road, North Saanich, BC, V8L 5V5</a><br><br>Built with <a href="https://typst.app/">Typst</a></p></div></footer></body></html>
