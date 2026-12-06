@@ -217,7 +217,7 @@ body {
   grid-auto-rows: 1fr;
   overflow-x: auto;
   scroll-behavior: smooth;  
-  scroll-snap-type: x proximity;
+  // scroll-snap-type: x proximity;
 }
 .scroller .card {
   border-radius: 10px;
@@ -252,6 +252,7 @@ article header {
   border-radius: 10pt;
   width: auto;
   height: 500px;
+  grid-auto-rows: 1fr;
   background-size: cover;
   background-position: center;
 }
@@ -266,7 +267,8 @@ button {
   width: 100%;
   gap: 8px;
 }
-button[class='secondary']::after {
+
+button[class='']::after, button[class='secondary']::after {
   content: '';
   width: 0.45em;
   height: 0.45em;
@@ -275,8 +277,7 @@ button[class='secondary']::after {
   transform: rotate(-45deg);
   transition: transform 0.1s ease;
 }
-
-button[class='secondary']:hover::after {
+button[class='']:hover::after, button[class='secondary']:hover::after {
   transform: translateX(3px) rotate(-45deg);
 }
 button[class='outline']:hover {
@@ -285,9 +286,14 @@ button[class='outline']:hover {
 button[class='outline contrast']:hover {
   background-color: #f2f2f2;
 }
+@media (min-width: 80rem) {
+  .container {
+    max-width: 60vw;
+  }
+}
 @media (max-width: 80rem) {
   .scroller .card {
-    width: 90vw;
+    width: 80vw;
   }
   footer {
     margin-left: -2em;
@@ -369,4 +375,4 @@ button[class='outline contrast']:hover {
     box-shadow: 0px 7px 15px 0px #8090b44c;
   }
 }
-</style><script></script></head><article class="grid banner "><div><h1>Rates</h1></div></article><div class="overflow-auto scroller"></div><main class="container"></main><p><br><br></p><footer class="grid"><div><h3>Regulatory Information</h3><p>The Victoria Flying Club operates under a Transport Canada issued Flight Training Unit Operator Certificate. We are designated by BC Education Quality Assurance (EQA) and the Private Training Institutions Regulatory Unit (PTIRU) within the System Integrity Branch (SIB) of the Ministry of Post-Secondary Education and Future Skills, who regulate our flight training programs.</p><p><a href="https://www.privatetraininginstitutions.gov.bc.ca/"><img src="https://gavales.github.io/assets/ptiru.png" alt="PTIRU Logo" width="100" height="100" style="display: inline;"></a> <a href="https://www2.gov.bc.ca/gov/content/education-training/post-secondary-education/institution-resources-administration/education-quality-assurance"><img src="https://gavales.github.io/assets/eqa.png" alt="BC EQA Logo" width="100" height="100" style="display: inline;"></a></p></div><div><h3>Office Hours</h3><p>Summer: 08:00-20:00 PDT<br>Winter: 08:00-17:00 PDT<br>7 days a week<br><br>© Victoria Flying Club, 2026</p></div><div><h3>Contact Information</h3><p><a href="mailto:info@flyvfc.com">info@flyvfc.com</a><br><a href="tel:+12506562833">(250) 656 - 2833</a><br><a href="https://www.google.com/maps/place/1852+Canso+Rd+%23101,+North+Saanich,+BC+V8L+5V5/@48.645088,-123.4226627,781m/data=!3m1!1e3!4m5!3m4!1s0x548f6862d4675999:0x1a95b70ceba8eea7!8m2!3d48.645088!4d-123.4200931?entry=ttu&amp;g_ep=EgoyMDI1MDIwMi4wIKXMDSoASAFQAw%3D%3D">101 - 1852 Canso Road, North Saanich, BC, V8L 5V5</a><br><br>Built with <a href="https://typst.app/">Typst</a></p></div></footer></body></html>
+</style><script></script></head><article class="grid banner "><div><h1>Rates</h1></div></article><div class="overflow-auto scroller"></div><main class="container"></main><p><br><br></p><footer class="grid"><div><h3>Regulatory Information</h3><p>The Victoria Flying Club operates under a Transport Canada issued Flight Training Unit Operator Certificate. We are designated by BC Education Quality Assurance (EQA) and the Private Training Institutions Regulatory Unit (PTIRU) within the System Integrity Branch (SIB) of the Ministry of Post-Secondary Education and Future Skills, who regulate our flight training programs.</p><p><a href="https://www.privatetraininginstitutions.gov.bc.ca/"><img src="https://gavales.github.io/assets/ptiru.png" alt="PTIRU Logo" width="100" height="100" style="display: inline;"></a> <a href="https://www2.gov.bc.ca/gov/content/education-training/post-secondary-education/institution-resources-administration/education-quality-assurance"><img src="https://gavales.github.io/assets/eqa.png" alt="BC EQA Logo" width="100" height="100" style="display: inline;"></a></p></div><div><h3>Office Hours</h3><p>Summer: 08:00-20:00 PDT<br>Winter: 08:00-17:00 PDT<br>7 days a week</p></div><div><h3>General Inquiries</h3><p><a href="mailto:info@flyvfc.com">info@flyvfc.com</a><br><a href="tel:+12506562833">(250) 656 - 2833</a><br><a href="https://www.google.com/maps/place/1852+Canso+Rd+%23101,+North+Saanich,+BC+V8L+5V5/@48.645088,-123.4226627,781m/data=!3m1!1e3!4m5!3m4!1s0x548f6862d4675999:0x1a95b70ceba8eea7!8m2!3d48.645088!4d-123.4200931?entry=ttu&amp;g_ep=EgoyMDI1MDIwMi4wIKXMDSoASAFQAw%3D%3D">101 - 1852 Canso Road, North Saanich, BC, V8L 5V5</a></p><hr><h3>Finance</h3><p><a href="mailto:finance@flyvfc.com">finance@flyvfc.com</a><br>E-transfers: payments@flyvfc.com<br></p><hr><p>© Victoria Flying Club, 2026<br>Built with <a href="https://typst.app/">Typst</a></p></div></footer></body></html>
