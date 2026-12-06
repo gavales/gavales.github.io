@@ -2,14 +2,9 @@
 @import url('https://fonts.cdnfonts.com/css/coelacanth');
 @import url('https://fonts.cdnfonts.com/css/latin-modern-sans');
 
-@supports (font: -apple-system-body) and (-webkit-appearance: none) {
-  html {
-    zoom: 99%;
-  }
-  footer {
-    margin-left: -2.0em;
-    margin-right: -2.0em;
-  }
+html {
+  padding: 0em;
+  margin: 0em;
 }
 :root {
   --select: #e4889680;
@@ -79,8 +74,8 @@
 
 footer {
   border-top: 1px solid var(--accent);
-  margin-left: -2.2em;
-  margin-right: -2.2em;
+  margin-left: 0em;
+  margin-right: 0em;
   padding-left: 2em;
   padding-right: 2em;
   background-color: #01216933;
@@ -170,8 +165,8 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--accent);
 }
 h2 {
-  margin-left: -1.2rem;
-  margin-right: -1.3rem;
+  margin-left: 0;
+  margin-right: 0;
   position: sticky;
   top: 0;
   background-color: var(--body-bg-color);
@@ -196,8 +191,8 @@ body {
   font-family: 'LMSans10', sans-serif;
   font-size: 1rem;
   position: relative;
-  padding-left: 2em;
-  padding-right: 2em;
+  padding-left: 0em;
+  padding-right: 0em;
   width: 100vw;
   hyphens: none;
   -ms-hyphens: none;
@@ -206,8 +201,8 @@ body {
 
 .banner {
   background-color: var(--accent);
-  margin-left: -2em;
-  margin-right: -2em;
+  margin-left: 0em;
+  margin-right: 0em;
   padding-left: 4em;
   padding-right: 4em;
   padding-top: 3em;
@@ -218,8 +213,8 @@ body {
   font-size: 1.2em;
 }
 .scroller {
-  margin-left: -2em;
-  margin-right: -2em;
+  margin-left: 0em;
+  margin-right: 0em;
   padding-top: 1em;
   padding-bottom: 1em;
   height: auto;
@@ -324,12 +319,15 @@ button[class='outline contrast']:hover {
   }
 }
 @media (max-width: 80rem) {
+  .container {
+    max-width: 90vw;
+  }
   .scroller .card {
     width: 80vw;
   }
   footer {
-    margin-left: -2em;
-    margin-right: -2em;
+    margin-left: 0em;
+    margin-right: 0em;
   }
   .fill img {
     height: 100%;
