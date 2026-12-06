@@ -2,6 +2,11 @@
 @import url('https://fonts.cdnfonts.com/css/coelacanth');
 @import url('https://fonts.cdnfonts.com/css/latin-modern-sans');
 
+@supports (font: -apple-system-body) and (-webkit-appearance: none) {
+  html {
+    zoom: 99%;
+  }
+}
 :root {
   --select: #e4889680;
   --accent: #011a54;
@@ -214,6 +219,7 @@ body {
   padding-top: 1em;
   padding-bottom: 1em;
   height: auto;
+  max-height: 90vh;
   display: grid;
   grid-auto-flow: column;
   grid-auto-rows: 1fr;
@@ -221,7 +227,7 @@ body {
   scroll-behavior: smooth;
   scrollbar-gutter: stable;
   scroll-snap-type: x mandatory;
-  scrollbar-color: var(--accent) #0121694c;
+  scrollbar-color: #8090b4 #01216900;
   scrollbar-width: thick;
   scrollbar-gutter: stable;
 }
