@@ -93,6 +93,8 @@ table {
   border-right: 1px solid var(--pico-table-border-color);
   border-top: 1px solid var(--pico-table-border-color);
   border-bottom: 1px solid var(--pico-table-border-color);
+  width: 100%;
+  table-layout: fixed;
 }
 table th {
   background-color: #0121691a;
@@ -215,9 +217,13 @@ body {
   display: grid;
   grid-auto-flow: column;
   grid-auto-rows: 1fr;
-  overflow-x: auto;
-  scroll-behavior: smooth;  
-  // scroll-snap-type: x proximity;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: var(--accent) #0121694c;
+  scrollbar-width: thick;
+  scrollbar-gutter: stable;
 }
 .scroller .card {
   border-radius: 10px;
@@ -228,6 +234,22 @@ body {
   display: inline-block;
   border: 2px solid var(--accent);
   scroll-snap-align: center;
+}
+
+.overflow-auto::-webkit-scrollbar {
+  -webkit-appearance: none;
+  width: 10px;
+  height: 10px;
+}
+.overflow-auto::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.overflow-auto::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+.overflow-auto::-webkit-scrollbar-thumb:hover {
+  background: #555;
 }
 
 article header {
@@ -251,7 +273,7 @@ article header {
   margin-top: 1em;
   border-radius: 10pt;
   width: auto;
-  height: 500px;
+  min-height: 500px;
   grid-auto-rows: 1fr;
   background-size: cover;
   background-position: center;
@@ -305,7 +327,6 @@ button[class='outline contrast']:hover {
 }
 @media (max-width: 50rem) {
   .home-child {
-    height: 500px;
     margin-left: 0em;
     margin-top: 1em;
   }

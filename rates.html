@@ -93,6 +93,8 @@ table {
   border-right: 1px solid var(--pico-table-border-color);
   border-top: 1px solid var(--pico-table-border-color);
   border-bottom: 1px solid var(--pico-table-border-color);
+  width: 100%;
+  table-layout: fixed;
 }
 table th {
   background-color: #0121691a;
@@ -215,9 +217,13 @@ body {
   display: grid;
   grid-auto-flow: column;
   grid-auto-rows: 1fr;
-  overflow-x: auto;
-  scroll-behavior: smooth;  
-  // scroll-snap-type: x proximity;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: var(--accent) #0121694c;
+  scrollbar-width: thick;
+  scrollbar-gutter: stable;
 }
 .scroller .card {
   border-radius: 10px;
@@ -228,6 +234,22 @@ body {
   display: inline-block;
   border: 2px solid var(--accent);
   scroll-snap-align: center;
+}
+
+.overflow-auto::-webkit-scrollbar {
+  -webkit-appearance: none;
+  width: 10px;
+  height: 10px;
+}
+.overflow-auto::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.overflow-auto::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+.overflow-auto::-webkit-scrollbar-thumb:hover {
+  background: #555;
 }
 
 article header {
@@ -251,7 +273,7 @@ article header {
   margin-top: 1em;
   border-radius: 10pt;
   width: auto;
-  height: 500px;
+  min-height: 500px;
   grid-auto-rows: 1fr;
   background-size: cover;
   background-position: center;
@@ -305,7 +327,6 @@ button[class='outline contrast']:hover {
 }
 @media (max-width: 50rem) {
   .home-child {
-    height: 500px;
     margin-left: 0em;
     margin-top: 1em;
   }
@@ -375,4 +396,4 @@ button[class='outline contrast']:hover {
     box-shadow: 0px 7px 15px 0px #8090b44c;
   }
 }
-</style><script></script></head><article class="grid banner "><div><h1>Rates</h1></div></article><div class="overflow-auto scroller"></div><main class="container"></main><p><br><br></p><footer class="grid"><div><h3>Regulatory Information</h3><p>The Victoria Flying Club operates under a Transport Canada issued Flight Training Unit Operator Certificate. We are designated by BC Education Quality Assurance (EQA) and the Private Training Institutions Regulatory Unit (PTIRU) within the System Integrity Branch (SIB) of the Ministry of Post-Secondary Education and Future Skills, who regulate our flight training programs.</p><p><a href="https://www.privatetraininginstitutions.gov.bc.ca/"><img src="https://gavales.github.io/assets/ptiru.png" alt="PTIRU Logo" width="100" height="100" style="display: inline;"></a> <a href="https://www2.gov.bc.ca/gov/content/education-training/post-secondary-education/institution-resources-administration/education-quality-assurance"><img src="https://gavales.github.io/assets/eqa.png" alt="BC EQA Logo" width="100" height="100" style="display: inline;"></a></p></div><div><h3>Office Hours</h3><p>Summer: 08:00-20:00 PDT<br>Winter: 08:00-17:00 PDT<br>7 days a week</p></div><div><h3>General Inquiries</h3><p><a href="mailto:info@flyvfc.com">info@flyvfc.com</a><br><a href="tel:+12506562833">(250) 656 - 2833</a><br><a href="https://www.google.com/maps/place/1852+Canso+Rd+%23101,+North+Saanich,+BC+V8L+5V5/@48.645088,-123.4226627,781m/data=!3m1!1e3!4m5!3m4!1s0x548f6862d4675999:0x1a95b70ceba8eea7!8m2!3d48.645088!4d-123.4200931?entry=ttu&amp;g_ep=EgoyMDI1MDIwMi4wIKXMDSoASAFQAw%3D%3D">101 - 1852 Canso Road, North Saanich, BC, V8L 5V5</a></p><hr><h3>Finance</h3><p><a href="mailto:finance@flyvfc.com">finance@flyvfc.com</a><br>E-transfers: payments@flyvfc.com<br></p><hr><p>© Victoria Flying Club, 2026<br>Built with <a href="https://typst.app/">Typst</a></p></div></footer></body></html>
+</style><script></script></head><article class="grid banner "><div><h1>Rates</h1></div></article><div class="overflow-auto scroller"></div><main class="container"><table><thead><tr><th colspan="2"><strong>Membership</strong></th></tr></thead><tbody><tr><td>Social Membership - /yr</td><td>$80</td></tr><tr><td>Flying Membership - /yr</td><td>$150</td></tr><tr><td>Sustaining Membership- /yr</td><td>$195</td></tr><tr><td>Temporary Membership (3-Months)</td><td>$50</td></tr><tr><td>Life Membership</td><td>$1500</td></tr></tbody></table><table><thead><tr><th colspan="2"><strong>Flight Training Application Fee</strong></th></tr></thead><tbody><tr><td>Recreational Pilot Permit (RPP)</td><td>$225</td></tr><tr><td>Private Pilot License (PPL)</td><td>$225</td></tr><tr><td>Commercial Pilot License (CPL)</td><td>$150</td></tr><tr><td>Instrument Rating (IR)</td><td>$150</td></tr><tr><td>Multi-engine Rating (MER)</td><td>$150</td></tr><tr><td>Class 4 Flight Instructor Rating (FIR)</td><td>$150</td></tr><tr><td>Night Rating</td><td>50</td></tr></tbody></table><table><thead><tr><th colspan="2"><strong>Aircraft Parking</strong></th></tr></thead><tbody><tr><td>Outdoor Parking - /month</td><td>$145</td></tr><tr><td>Indoor Hangar Parking<sup>47</sup> - /month</td><td>$568</td></tr><tr><td>Short Term Parking - /night</td><td>$25</td></tr></tbody></table><table><thead><tr><th colspan="2"><strong>Facility Rental</strong></th></tr></thead><tbody><tr><td>Classroom</td><td></td></tr><tr><td>Lounge</td><td></td></tr><tr><td>Boardroom</td><td></td></tr><tr><td>Briefing Room</td><td></td></tr></tbody></table><table><thead><tr><th colspan="2"><strong>Booking Cancellation Fees</strong></th></tr></thead><tbody><tr><td>Aircraft - /hr</td><td>$150</td></tr><tr><td>Instructor - /hr</td><td>$100</td></tr></tbody></table><table><thead><tr><th colspan="2"><strong>Ground School</strong></th></tr></thead><tbody><tr><td>Private Pilot License</td><td>$455</td></tr><tr><td>Commercial Pilot License</td><td>$910</td></tr><tr><td>Mountain Awareness Course</td><td>$200</td></tr><tr><td>Instrument Rating</td><td>$550</td></tr><tr><td>Additional Ground School - /hr</td><td>50</td></tr></tbody></table><table><thead><tr><th colspan="2"><strong>Aircraft (/hr)</strong></th></tr></thead><tbody><tr><td>Piper Seminole</td><td>$430</td></tr><tr><td>Cessna Training Fleet</td><td>$219</td></tr><tr><td>Cessna 172N<sup>49</sup></td><td>$175</td></tr><tr><td>Piper Arrow PA-28R-200<sup>49</sup></td><td>$200</td></tr><tr><td>Piper Tomahawk PA-38-112<sup>49</sup></td><td>$149</td></tr><tr><td>Alsim AL250 Flight Training Device</td><td>$100</td></tr></tbody></table><table><thead><tr><th colspan="2"><strong>Instructor (/hr)</strong></th></tr></thead><tbody><tr><td>RPP/PPL/CPL</td><td>$100</td></tr><tr><td>Class 1</td><td>$110</td></tr><tr><td>FIR / IR / MER</td><td>$110</td></tr><tr><td>Solo Monitor</td><td>$38</td></tr></tbody></table><table><thead><tr><th colspan="2"><strong>Written Exam &amp; Licensing</strong></th></tr></thead><tbody><tr><td>Written Exam Fee - PPL</td><td>$65</td></tr><tr><td>Written Exam Fee - Other</td><td>$35</td></tr><tr><td>PSTAR &amp; ROC-A Exams</td><td>$30</td></tr><tr><td>Flight Test Examiner</td><td>$400</td></tr><tr><td>Licensing Fee - PPL</td><td>$55</td></tr><tr><td>Licensing Fee - CPL</td><td>$55</td></tr><tr><td>Licensing Fee - New Rating</td><td>$30</td></tr></tbody></table></main><p><br><br></p><footer class="grid"><div><h3>Regulatory Information</h3><p>The Victoria Flying Club operates under a Transport Canada issued Flight Training Unit Operator Certificate. We are designated by BC Education Quality Assurance (EQA) and the Private Training Institutions Regulatory Unit (PTIRU) within the System Integrity Branch (SIB) of the Ministry of Post-Secondary Education and Future Skills, who regulate our flight training programs.</p><p><a href="https://www.privatetraininginstitutions.gov.bc.ca/"><img src="https://gavales.github.io/assets/ptiru.png" alt="PTIRU Logo" width="100" height="100" style="display: inline;"></a> <a href="https://www2.gov.bc.ca/gov/content/education-training/post-secondary-education/institution-resources-administration/education-quality-assurance"><img src="https://gavales.github.io/assets/eqa.png" alt="BC EQA Logo" width="100" height="100" style="display: inline;"></a></p></div><div><h3>Office Hours</h3><p>Summer: 08:00-20:00 PDT<br>Winter: 08:00-17:00 PDT<br>7 days a week</p></div><div><h3>General Inquiries</h3><p><a href="mailto:info@flyvfc.com">info@flyvfc.com</a><br><a href="tel:+12506562833">(250) 656 - 2833</a><br><a href="https://www.google.com/maps/place/1852+Canso+Rd+%23101,+North+Saanich,+BC+V8L+5V5/@48.645088,-123.4226627,781m/data=!3m1!1e3!4m5!3m4!1s0x548f6862d4675999:0x1a95b70ceba8eea7!8m2!3d48.645088!4d-123.4200931?entry=ttu&amp;g_ep=EgoyMDI1MDIwMi4wIKXMDSoASAFQAw%3D%3D">101 - 1852 Canso Road, North Saanich, BC, V8L 5V5</a></p><hr><h3>Finance</h3><p><a href="mailto:finance@flyvfc.com">finance@flyvfc.com</a><br>E-transfers: payments@flyvfc.com<br></p><hr><p>© Victoria Flying Club, 2026<br>Built with <a href="https://typst.app/">Typst</a></p></div></footer><section role="doc-endnotes"><ol style="list-style-type: none"><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ol></section></body></html>
